@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/dashboard_db
+    username: postgres
+    password: your_password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+jwt:
+  # 512-bit secret key for HS256 (최소 256-bit 필요)
+  secret: StudyDashboardSecretKey2024VeryLongStringForSecurityAuthenticationAndAuthorization!!
+  expiration: 86400000  # 24시간 (ms)
+
+cors:
+  allowed-origins: http://localhost:5173
